@@ -68,3 +68,25 @@ print(f'Me encanta comer {comida1} y {comida2}')
 # Ejemplo: .upper(), .lower(), .replace(), etc.
 # ---------------------------------------------------------------
 print(f'Me encanta comer {comida2.upper()} con {nombre.lower()}')
+
+#crear una lista con las letras separadas de la palabra 
+#"parangaricutirimicuaro"
+#crear 4 variables con las palabras utulizando las letras 
+#de esta lista (utilizando posiciones)
+#uniendo en una frase final
+letra = ["p", "a", "r", "a", "n", "g", "a", "r","i","c","u","t","i","r","i","m","i","c","u","a","r","o"]
+#rio
+palabra1 = letra[2].upper() + letra[8] + letra[21]
+print(palabra1)
+
+#cortar
+palabra2 = letra[9].upper() + letra[21] + letra[2] + letra[11] + letra[1] + letra[7]
+print(palabra2)
+
+#paga
+palabra3 = letra[0] + letra[1] + letra[5] + letra[3]
+print(palabra3)
+
+#aura
+palabra4 = letra[1].upper() + letra[10] + letra[2] + letra[3]
+print(palabra4)
